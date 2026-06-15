@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Bimantara27/Documents/Membangun_model/mlruns/591672350136170949/3e66a9ee58e54a8fbd9e38d9824ce6c5/artifacts
+end_time: 1780904851694
+entry_point_name: ''
+experiment_id: '591672350136170949'
+lifecycle_stage: active
+run_id: 3e66a9ee58e54a8fbd9e38d9824ce6c5
+run_name: RandomForest_tuned
+run_uuid: 3e66a9ee58e54a8fbd9e38d9824ce6c5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780904846704
+status: 3
+tags: []
+user_id: Bimantara27
